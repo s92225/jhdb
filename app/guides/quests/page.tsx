@@ -53,7 +53,7 @@ type IntegratedQuest = {
   giver?: string // 任務 NPC
   location?: string // 位置
   steps?: any // workflow alt name
-  versionNotes?: Array<{ date?: string; file?: string; note?: string }>
+  versionNotes?: Array<{ date?: string; file?: string; note?: string; href?: string }>
   sourceRefs?: Array<{ file?: string; excerpt?: string }>
   weapons?: WeaponsData // 神兵資料
   blackwoodToken?: { source: string; details: string }
@@ -276,6 +276,7 @@ export default function QuestsPage() {
       q.summary,
       q.giver,
       q.location,
+      ...arr(q.rewards),
       ...(Array.isArray(q.targets) ? (q.targets as any[]).map((x) => stringifyItem(x) ?? '') : []),
       ...(Array.isArray(q.workflow) ? (q.workflow as any[]).map((x) => stringifyItem(x) ?? '') : []),
       ...(Array.isArray(q.steps) ? (q.steps as any[]).map((x) => stringifyItem(x) ?? '') : []),
@@ -305,7 +306,7 @@ export default function QuestsPage() {
 
       <CategoryTabs
         items={items}
-        searchPlaceholder="搜尋任務名稱、流程…"
+        searchPlaceholder="搜尋任務名稱、流程、獎勵…"
         orderedCategories={['新手', '新手進階', '新手/蒙古', '門派', '城市', '練功', '練功/多階段', '副本/解謎', '世界BOSS']}
       />
 
@@ -435,6 +436,7 @@ function QuestCard({ q }: { q: IntegratedQuest }) {
                     {v.date ? <span className="font-sans">{v.date}</span> : null}
                   </div>
                   <div className="mt-0.5 text-sm text-ink">{v.note || '—'}</div>
+                  {v.href ? <Link href={v.href} className="underline underline-offset-4">查看公告整理 →</Link> : null}
                 </li>
               ))}
             </ol>

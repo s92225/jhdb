@@ -1,5 +1,50 @@
 [
   {
+    "id": "update-official-23-dec-2026",
+    "date": "23 Dec 2026",
+    "title": "全服公告改為每 3 小時・玩家奇遇與劫難",
+    "content": "例行全服公告由每 1 小時一次改為每 3 小時一次。同日新增玩家奇遇／劫難：每 3 小時隨機抽選一名在線玩家觸發事件。\n\n奇遇包括：獲得 100 金、降龍凝氣丹、九天靈芝、氣血與精神回滿、天蠶甲。\n劫難包括：被盜 100 金、扣 100 氣、扣 100 精、扣 10,000 經驗、扣 1,000 潛能。\n\n遇到劫難可按身法 ÷ 2 的百分比躲避，機率最高 60%。躲避成功以青色公告，失敗以紅色公告。氣或精不足時照常結算死亡；事件結束後即時刷新狀態欄與背包。官網未公布各結果的抽選機率。",
+    "sourceFile": "official",
+    "sourceUrl": "https://eokatok.mystrikingly.com/",
+    "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "update-official-13-dec-2026",
+    "date": "13 Dec 2026",
+    "title": "天機榜：每 30 分鐘公告一項全服排名",
+    "content": "天機榜每 30 分鐘隨機抽選一項排名，並用金黃色公告列出該項的全服前三名。\n\n共 13 項：年齡、臂力、悟性、根骨、身法、戰鬥經驗、潛能、內力、精力、氣、精、殺戮電腦、殺戮玩家。",
+    "sourceFile": "official",
+    "sourceUrl": "https://eokatok.mystrikingly.com/",
+    "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "update-official-07-dec-2026",
+    "date": "07 Dec 2026",
+    "title": "天地異變追加夜行套裝掉落",
+    "content": "擊殺每小時被強化的 NPC 仍必得謫仙淚，並新增一項獨立的 50% 夜行套裝掉落機率。\n\n套裝由聽風斗笠、夜行墨衣、疾風護腕、踏雪無痕靴組成。集齊四件後，有機率觸發 50% 減傷。\n50% 掉落率並非減傷觸發率。官方未公布減傷的觸發機率，也未列明一次掉落多少件或各部件的分布。",
+    "sourceFile": "official",
+    "sourceUrl": "https://eokatok.mystrikingly.com/",
+    "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "update-official-05-dec-2026",
+    "date": "05 Dec 2026",
+    "title": "天地異變：每小時強化隨機 NPC",
+    "content": "系統每小時隨機選一隻 NPC，將其氣血及四維屬性提高至兩倍，並發全服公告。\n\n擊殺目標必掉謫仙淚，可獲 20,000 經驗。若一小時內無人擊殺，該 NPC 回復原狀，系統另選新目標。",
+    "sourceFile": "official",
+    "sourceUrl": "https://eokatok.mystrikingly.com/",
+    "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "update-official-10-nov-2026",
+    "date": "10 Nov 2026",
+    "title": "三大世界 BOSS 新增稀有丹藥掉落",
+    "content": "江上游、齊雲敖、火工頭陀的必得黃金獎勵維持不變，擊殺時另有 1% 機率掉落三尸清心丸，或 10% 機率掉落潛能神丹。\n\n兩種稀有丹藥互斥，每次擊殺最多掉落其中一種。",
+    "sourceFile": "official",
+    "sourceUrl": "https://eokatok.mystrikingly.com/",
+    "verifiedAt": "2026-12-31"
+  },
+  {
     "id": "update-official-31-oct-2026",
     "date": "31 Oct 2026",
     "title": "氣勢系統正式上線",
